@@ -1,0 +1,13 @@
+trigger:
+     -main
+pool:
+    -vsImage:'Ubuntu-Latest'
+
+    steps:
+     Tasks:pipeline
+     input:
+     modelName:generic
+     goal:'compile'
+     jdk Version:'java version 21'
+     javaPackageName:
+     DisplayName:'HotelBooking'
